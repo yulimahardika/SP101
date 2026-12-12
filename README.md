@@ -5,158 +5,300 @@
 
 
 
+group-title="📺 ||AYAH JAHAT|| 📺"
+
 
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-230.jpg" group-title="?? AYAH JAHAT", JUL-230 Mungkinkah Istri Baru Ayahku Merupakan Orang Luar Negeri Yang Haus Sex? – June Lovejoy
+
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-230.jpg" group-title="📺 ||AYAH JAHAT|| 📺", JUL-230 Mungkinkah Istri Baru Ayahku Merupakan Orang Luar Negeri Yang Haus Sex? – June Lovejoy
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMjMwLW11bmdraW5rYWgtaXN0cmktYmFydS1heWFoa3UtbWVydXBha2FuLW9yYW5nLWx1YXItbmVnZXJpLXlhbmctaGF1cy1zZXgtanVuZS1sb3Zlam95.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nsps-487.jpg" group-title="?? SI CANTIK", NSPS-487 Merubah Istriku Menjadi Budak Seks – Iroha Narumiya
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uc3BzLTQ4Ny1tZXJ1YmFoLWlzdHJpa3UtbWVuamFkaS1idWRhay1zZWtzLWlyb2hhLW5hcnVtaXlh.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-535.jpg" group-title="?? LAKI HEBAT", SSIS-535 Si Montok Suka Menggoda – Ria Yamete
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", JUC-696 Digenjot Ayah Mertua – Momoka Nishina
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWMtNjk2LWRpZ2Vuam90LWF5YWgtbWVydHVhLW1vbW9rYS1uaXNoaW5h.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", SNOS-394 [Subtitle Indonesia] In A Rural Hot Spring Inn
+https://app.govideolink.com/videos/yE2g2y4fwbw8e6Dq7YHw/?utm_source=direct&utm_medium=invite_link
+
+=========================>
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-535.jpg" group-title="📺||LAKI HEBAT||📺", SSIS-535 Si Montok Suka Menggoda – Ria Yamete
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc2lzLTUzNS1zaS1tb250b2stc3VrYS1tZW5nZ29kYS1yaWEteWFtZXRl.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/snos-056.jpg" group-title="?? LAKI HEBAT", SNOS-056 Sahabatku, Teman Tidurku – Saika Kawakita
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/snos-056.jpg" group-title="📺||LAKI HEBAT||📺", SNOS-056 Sahabatku, Teman Tidurku – Saika Kawakita
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zbm9zLTA1Ni1zYWhhYmF0a3UtdGVtYW4tdGlkdXJrdS1zYWlrYS1rYXdha2l0YQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/oksn-191.jpg" group-title="?? LAKI HEBAT", OKSN-191 Kepincut Kontol Besar Anak Tiri – Nachi Kurosawa
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/oksn-191.jpg" group-title="📺 ||LAKI HEBAT|| 📺", OKSN-191 Kepincut Kontol Besar Anak Tiri – Nachi Kurosawa
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9va3NuLTE5MS1rZXBpbmN1dC1rb250b2wtYmVzYXItYW5hay10aXJpLW5hY2hpLWt1cm9zYXdh.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/midv-794.jpg" group-title="?? LAKI HEBAT", MIDV-794 Kereta Bergoyang Aku Menggelinjang – Honami Takahashi
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/midv-794.jpg" group-title="📺 ||LAKI HEBAT|| 📺", MIDV-794 Kereta Bergoyang Aku Menggelinjang – Honami Takahashi
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWR2LTc5NC1rZXJldGEtYmVyZ295YW5nLWFrdS1tZW5nZ2VsaW5qYW5nLWhvbmFtaS10YWthaGFzaGk.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/cawd-677.jpg" group-title="?? BELAJAR SEKOLAH", CAWD-677 Hadiah Dari Guruku Tercinta Bikin Puas, Ketagihan Dan Tak Terlupakan – Yuuhi Shitara
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9jYXdkLTY3Ny1oYWRpYWgtZGFyaS1ndXJ1a3UtdGVyY2ludGEtYmlraW4tcHVhcy1rZXRhZ2loYW4tZGFuLXRhay10ZXJsdXBha2FuLXl1dWhpLXNoaXRhcmE.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mida-086.jpg" group-title="?? LAKI HEBAT", MIDA-086 Cewek Mah Gampang Bet Di Begoin – Sakura Miura
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mida-086.jpg" group-title="📺 ||LAKI HEBAT|| 📺", MIDA-086 Cewek Mah Gampang Bet Di Begoin – Sakura Miura
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWRhLTA4Ni1jZXdlay1tYWgtZ2FtcGFuZy1iZXQtZGktYmVnb2luLXNha3VyYS1taXVyYQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssni-152.jpg" group-title="?? BELAJAR SEKOLAH", SSNI-152 Guru Cantik Diganbang Sekelas – Yua Mikami
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc25pLTE1Mi1ndXJ1LWNhbnRpay1kaWdhbmJhbmctc2VrZWxhcy15dWEtbWlrYW1p.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jur-287.jpg" group-title="?? SI CANTIK", JUR-287 Istri Cantik Kebanggaan Suami – Mary Tachibana
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdXItMjg3LWlzdHJpLWNhbnRpay1rZWJhbmdnYWFuLXN1YW1pLW1hcnktdGFjaGliYW5h.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/miaa-455.jpg" group-title="?? LAKI HEBAT", MIAA-455 Gadis Desa Pada Ga Pake BEHA! – Rui Miura
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWFhLTQ1NS1nYWRpcy1kZXNhLXBhZGEtZ2EtcGFrZS1iZWhhLXJ1aS1taXVyYQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/abp-835.jpg" group-title="?? LAKI HEBAT", ABP-835 Ternyata Tetanggaku Artis AV – Mion Sonoda
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hYnAtODM1LXRlcm55YXRhLXRldGFuZ2dha3UtYXJ0aXMtYXYtbWlvbi1zb25vZGE.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/venx-124.jpg" group-title="?? LAKI HEBAT", VENX-124 Bokong Siapa Ini? – Alice Kisaki
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92ZW54LTEyNC1ib2tvbmctc2lhcGEtaW5pLWFsaWNlLWtpc2FraQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sero-151.jpg" group-title="?? LAKI HEBAT", SERO-151 Budak Nafsu Bunda – Reiko Kobayakawa
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zZXJvLTE1MS1idWRhay1uYWZzdS1idW5kYS1yZWlrby1rb2JheWFrYXdh.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-373.jpg" group-title="?? KANTOR & KERJAAN", ADN-373 Tak Direlakan Bossku – Kana Kusakabe
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMzczLXRhay1kaXJlbGFrYW4tYm9zc2t1LWthbmEta3VzYWthYmU.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ngod-216.jpg" group-title="?? LAKI HEBAT", NGOD-216 Siang Sok Alim, Malam Ngentot Dalam – Yui Hatano
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uZ29kLTIxNi1zaWFuZy1zb2stYWxpbS1tYWxhbS1uZ2VudG90LWRhbGFtLXl1aS1oYXRhbm8.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="?? AYAH JAHAT", JUC-696 Digenjot Ayah Mertua – Momoka Nishina
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWMtNjk2LWRpZ2Vuam90LWF5YWgtbWVydHVhLW1vbW9rYS1uaXNoaW5h.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/avop-442.jpg" group-title="?? LAKI HEBAT", AVOP-442 Ngecreampie Memek SMP Setiap Hari – Emi Tsubai
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hdm9wLTQ0Mi1uZ2VjcmVhbXBpZS1tZW1lay1zbXAtc2V0aWFwLWhhcmktZW1pLXRzdWJhaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-721.jpg" group-title="?? LAKI HEBAT", JUL-721 Karyawan Mesum – Uno Kanaya
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtNzIxLWthcnlhd2FuLW1lc3VtLXVuby1rYW5heWE.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fns-087.jpg" group-title="?? LAKI HEBAT", FNS-087 Aizawa si Konyol yg Beruntung! – Ranran Fujii
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mbnMtMDg3LWFpemF3YS1zaS1rb255b2wteWctYmVydW50dW5nLXJhbnJhbi1mdWppaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ipzz-793.jpg" group-title="?? LAKI HEBAT", IPZZ-793 Mantan Bintang, Brondong Makin Kencang – Miu Nakamura
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9pcHp6LTc5My1tYW50YW4tYmludGFuZy1icm9uZG9uZy1tYWtpbi1rZW5jYW5nLW1pdS1uYWthbXVyYQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-469.jpg" group-title="?? MERTUA", JUL-469 Semalam Bersama Mertua – Yuko Shiraki
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtNDY5LXNlbWFsYW0tYmVyc2FtYS1tZXJ0dWEteXVrby1zaGlyYWtp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dvmm-403.jpg" group-title="?? LAKI HEBAT", DVMM-403 SexDroid, SexMachine – Mina Kitano
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kdm1tLTQwMy1zZXhkcm9pZC1zZXhtYWNoaW5lLW1pbmEta2l0YW5v.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/tek-073.jpg" group-title="?? LAKI HEBAT", TEK-073 Pacarku Adalah Seorang Yua Mikami
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS90ZWstMDczLXBhY2Fya3UtYWRhbGFoLXNlb3JhbmcteXVhLW1pa2FtaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fns-186.jpg" group-title="?? LAKI HEBAT", FNS-186 Pendatang Baru Vs Penghuni Lama – Jun Megami
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mbnMtMTg2LXBlbmRhdGFuZy1iYXJ1LXZzLXBlbmdodW5pLWxhbWEtanVuLW1lZ2FtaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/san-437.jpg" group-title="?? LAKI HEBAT", SAN-437 Inikah Rasanya Cinta – Yuu Kawakami
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zYW4tNDM3LWluaWthaC1yYXNhbnlhLWNpbnRhLXl1dS1rYXdha2FtaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-131.jpg" group-title="?? LAKI HEBAT", JUL-131 Latihan Mengasuh Anak – Sachiko
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMTMxLWxhdGloYW4tbWVuZ2FzdWgtYW5hay1zYWNoaWtv.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-018.jpg" group-title="?? KELUARGA", ADN-018 Diperkosa Adik Ipar – Ai Sayama
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMDE4LWRpcGVya29zYS1hZGlrLWlwYXItYWktc2F5YW1h.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fsdss-907.jpg" group-title="?? BELAJAR SEKOLAH", FSDSS-907 Murid Binal Nakalnya Ga Ada Lawan – Sora Eren
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mc2Rzcy05MDctbXVyaWQtYmluYWwtbmFrYWxueWEtZ2EtYWRhLWxhd2FuLXNvcmEtZXJlbg.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mimk-140.jpg" group-title="?? LAKI HEBAT", MIMK-140 Akhirnya Aku Tahu yg Aku Butuhkan, Terima Kasih Pak – Non Shirohana
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taW1rLTE0MC1ha2hpcm55YS1ha3UtdGFodS15Zy1ha3UtYnV0dWhrYW4tdGVyaW1hLWthc2loLXBhay1ub24tc2hpcm9oYW5h.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/venx-108.jpg" group-title="?? LAKI HEBAT", VENX-108 Tidak Bisa Hidup Tanpa Putranya – Kana Morizawa
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92ZW54LTEwOC10aWRhay1iaXNhLWhpZHVwLXRhbnBhLXB1dHJhbnlhLWthbmEtbW9yaXphd2E.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-212.jpg" group-title="?? LAKI HEBAT", SSIS-212 Reuni dengan Mantan Gebetanku yang Kini adalah Seorang Aktris AV Terkenal – Tsukasa Aoi
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc2lzLTIxMi1yZXVuaS1kZW5nYW4tbWFudGFuLWdlYmV0YW5rdS15YW5nLWtpbmktYWRhbGFoLXNlb3JhbmctYWt0cmlzLWF2LXRlcmtlbmFsLXRzdWthc2EtYW9p.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/midv-980.jpg" group-title="?? LAKI HEBAT", MIDV-980 Mbak, Sekalian Bersihin Juga Otak Penonton Disini, Biar Ga Coli Mulu – Nao Jinguuji
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWR2LTk4MC1tYmFrLXNla2FsaWFuLWJlcnNpaGluLWp1Z2Etb3Rhay1wZW5vbnRvbi1kaXNpbmktYmlhci1nYS1jb2xpLW11bHUtbmFvLWppbmd1dWpp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fjin-143.jpg" group-title="?? LAKI HEBAT", FJIN-143 Suster Ngesotnya Home Service – Yuri Honma
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mamluLTE0My1zdXN0ZXItbmdlc290bnlhLWhvbWUtc2VydmljZS15dXJpLWhvbm1h.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pred-111.jpg" group-title="?? IBU JAHAT", PRED-111 Dikibulin Ibu-Ibu RT – Aika Yamagishi
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcmVkLTExMS1kaWtpYnVsaW4taWJ1LWlidS1ydC1haWthLXlhbWFnaXNoaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jufe-505.jpg" group-title="?? LAKI HEBAT", JUFE-505 Berbagi Kamar Di Sebuah Penginapan Dalam Perjalanan Bisnis – Ran Kikuno
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWZlLTUwNS1iZXJiYWdpLWthbWFyLWRpLXNlYnVhaC1wZW5naW5hcGFuLWRhbGFtLXBlcmphbGFuYW4tYmlzbmlzLXJhbi1raWt1bm8.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nacr-998.jpg" group-title="?? LAKI HEBAT", NACR-998 Menggoda Kurir Barang – Shiori Tsukada
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uYWNyLTk5OC1tZW5nZ29kYS1rdXJpci1iYXJhbmctc2hpb3JpLXRzdWthZGE.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-112.jpg" group-title="?? LAKI HEBAT", JUL-112 Sato-kun, Budak Korporat yg Letoy! – Mei Iwasa
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMTEyLXNhdG8ta3VuLWJ1ZGFrLWtvcnBvcmF0LXlnLWxldG95LW1laS1pd2FzYQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssni-732.jpg" group-title="?? SI CANTIK", SSNI-732 Menuruti Perintah Suami – Aika Yumeno
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc25pLTczMi1tZW51cnV0aS1wZXJpbnRhaC1zdWFtaS1haWthLXl1bWVubw.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nkkd-252.jpg" group-title="?? LAKI HEBAT", NKKD-252 Tante Seksi Yang Gak Sengaja Lihat Kontol Pacar Anaknya – Mary Tachibana
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9ua2tkLTI1Mi10YW50ZS1zZWtzaS15YW5nLWdhay1zZW5nYWphLWxpaGF0LWtvbnRvbC1wYWNhci1hbmFrbnlhLW1hcnktdGFjaGliYW5h.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/voss-171.jpg" group-title="?? KANTOR & KERJAAN", VOSS-171 Bosku Seorang Wanita Panggilan – Maho Kanno
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92b3NzLTE3MS1ib3NrdS1zZW9yYW5nLXdhbml0YS1wYW5nZ2lsYW4tbWFoby1rYW5ubw.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dldss-430.jpg" group-title="?? BELAJAR SEKOLAH", DLDSS-430 Pelakor Berkedok Guru TK – Mami Zenba
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kbGRzcy00MzAtcGVsYWtvci1iZXJrZWRvay1ndXJ1LXRrLW1hbWktemVuYmE.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dvdes-825.jpg" group-title="?? LAKI HEBAT", DVDES-825 Menjadi Mainan Seks Keponakanku – Ayumi Shinoda
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kdmRlcy04MjUtbWVuamFkaS1tYWluYW4tc2Vrcy1rZXBvbmFrYW5rdS1heXVtaS1zaGlub2Rh.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-097.jpg" group-title="?? LAKI HEBAT", SONE-097 Jebakan Mantan Pacar Dengan Obat Afrodisiak – Hikaru Nagi
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTA5Ny1qZWJha2FuLW1hbnRhbi1wYWNhci1kZW5nYW4tb2JhdC1hZnJvZGlzaWFrLWhpa2FydS1uYWdp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/midv-039.jpg" group-title="?? LAKI HEBAT", MIDV-039 Hardcore Sex Setelah Pantangan Sebulan – Mirai Asumi
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWR2LTAzOS1oYXJkY29yZS1zZXgtc2V0ZWxhaC1wYW50YW5nYW4tc2VidWxhbi1taXJhaS1hc3VtaQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nsps-873.jpg" group-title="?? IBU JAHAT", NSPS-873 Cinta Terlarang Ibu Dan Anak Tiri – Reiko Kitagawa
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uc3BzLTg3My1jaW50YS10ZXJsYXJhbmctaWJ1LWRhbi1hbmFrLXRpcmktcmVpa28ta2l0YWdhd2E.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-245.jpg" group-title="?? KELUARGA", MEYD-245 Perselingkuhan Dengan Kakak Ipar – Meguri
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTI0NS1wZXJzZWxpbmdrdWhhbi1kZW5nYW4ta2FrYWstaXBhci1tZWd1cmk.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/aldn-218.jpg" group-title="?? LAKI HEBAT", ALDN-218 Perjalanan Taboo Keluarga Ku – Sara itou
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hbGRuLTIxOC1wZXJqYWxhbmFuLXRhYm9vLWtlbHVhcmdhLWt1LXNhcmEtaXRvdQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-078.jpg" group-title="?? MERTUA", JUL-078 Di Gelapnya Malam Bersama Menantu Toge – Saori Yagami
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMDc4LWRpLWdlbGFwbnlhLW1hbGFtLWJlcnNhbWEtbWVuYW50dS10b2dlLXNhb3JpLXlhZ2FtaQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nkkd-252.jpg" group-title="?? LAKI HEBAT", NKKD-252 Tante Seksi Yang Gak Sengaja Lihat Kontol Pacar Anaknya – Mary Tachibana
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9ua2tkLTI1Mi10YW50ZS1zZWtzaS15YW5nLWdhay1zZW5nYWphLWxpaGF0LWtvbnRvbC1wYWNhci1hbmFrbnlhLW1hcnktdGFjaGliYW5h.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-619.jpg" group-title="?? LAKI HEBAT", JUL-619 Bertemu Dengan Teman Masa Kecil – Asahi Mizuno
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtNjE5LWJlcnRlbXUtZGVuZ2FuLXRlbWFuLW1hc2Eta2VjaWwtYXNhaGktbWl6dW5v.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-032.jpg" group-title="?? IBU JAHAT", ADN-032 Obsesi Murid Terhadap Ibu Guru Cantik – Yui Hatano
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMDMyLW9ic2VzaS1tdXJpZC10ZXJoYWRhcC1pYnUtZ3VydS1jYW50aWsteXVpLWhhdGFubw.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/aldn-218.jpg" group-title="?? LAKI HEBAT", ALDN-218 Perjalanan Taboo Keluarga Ku – Sara itou
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hbGRuLTIxOC1wZXJqYWxhbmFuLXRhYm9vLWtlbHVhcmdhLWt1LXNhcmEtaXRvdQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-801.jpg" group-title="?? LAKI HEBAT", MEYD-801 Godaan Tukang Air – Tsumugi Akari
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTgwMS1nb2RhYW4tdHVrYW5nLWFpci10c3VtdWdpLWFrYXJp.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fsdss-989.jpg" group-title="?? AYAH JAHAT", FSDSS-989 Semoga, Aku Bukan Ayahnya – Nene Yoshitaka
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mc2Rzcy05ODktc2Vtb2dhLWFrdS1idWthbi1heWFobnlhLW5lbmUteW9zaGl0YWth.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sspd-175.jpg" group-title="?? LAKI HEBAT", SSPD-175 Dendam yang Membara – Tina Nanami, Miwa Suzaki
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc3BkLTE3NS1kZW5kYW0teWFuZy1tZW1iYXJhLXRpbmEtbmFuYW1pLW1pd2Etc3V6YWtp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/atid-664.jpg" group-title="?? LAKI HEBAT", ATID-664 Detektif Paok, Akhirnya Pernah Menang.. – Miu Shiromine
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hdGlkLTY2NC1kZXRla3RpZi1wYW9rLWFraGlybnlhLXBlcm5haC1tZW5hbmctbWl1LXNoaXJvbWluZQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dvdes-880.jpg" group-title="?? IBU JAHAT", DVDES-880 Teman Sekelasku Mengerjai Ibuku Sendiri – Chitose Saegusa
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kdmRlcy04ODAtdGVtYW4tc2VrZWxhc2t1LW1lbmdlcmphaS1pYnVrdS1zZW5kaXJpLWNoaXRvc2Utc2FlZ3VzYQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fsdss-965.jpg" group-title="?? LAKI HEBAT", FSDSS-965 Bau Keringat Adalah Fetishku – Rin Hachimitsu
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mc2Rzcy05NjUtYmF1LWtlcmluZ2F0LWFkYWxhaC1mZXRpc2hrdS1yaW4taGFjaGltaXRzdQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/roe-461.jpg" group-title="?? IBU JAHAT", ROE-461 Inget, Ini Cuma Hiburan, Bukan Untuk Di Tiru!! – Sakura Satsuki
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9yb2UtNDYxLWluZ2V0LWluaS1jdW1hLWhpYnVyYW4tYnVrYW4tdW50dWstZGktdGlydS1zYWt1cmEtc2F0c3VraQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-572.jpg" group-title="?? AYAH JAHAT", MEYD-572 10 Kali Melakukannya Dengan Ayah Mertua, Disaat Suami Sedang Merokok – Kaho Imai
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTU3Mi0xMC1rYWxpLW1lbGFrdWthbm55YS1kZW5nYW4tYXlhaC1tZXJ0dWEtZGlzYWF0LXN1YW1pLXNlZGFuZy1tZXJva29rLWthaG8taW1haQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-147.jpg" group-title="?? LAKI HEBAT", MEYD-147 Terlalu Sange ke MILF Langsung ku Jilat Saja Vaginanya – Aki Sasaki
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTE0Ny10ZXJsYWx1LXNhbmdlLWtlLW1pbGYtbGFuZ3N1bmcta3UtamlsYXQtc2FqYS12YWdpbmFueWEtYWtpLXNhc2FraQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pred-149.jpg" group-title="?? LAKI HEBAT", PRED-149 Ivestigasi Selama 7 Hari – Touka Rinne
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcmVkLTE0OS1pdmVzdGlnYXNpLXNlbGFtYS03LWhhcmktdG91a2EtcmlubmU.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/snos-070.jpg" group-title="?? MERTUA", SNOS-070 Obat Mujarab Untuk Menantu Biadab! – Hana Kuraki
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zbm9zLTA3MC1vYmF0LW11amFyYWItdW50dWstbWVuYW50dS1iaWFkYWItaGFuYS1rdXJha2k.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-923.jpg" group-title="?? LAKI HEBAT", SONE-923 COCOMELONXXX – Mitsuha Ashitaba
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTkyMy1jb2NvbWVsb254eHgtbWl0c3VoYS1hc2hpdGFiYQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ure-068.jpg" group-title="?? SI CANTIK", URE-068 Perselingkuhanku Terjadi Ketika Hasrat Seksualku Memuncak – Minori Hatsune
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS91cmUtMDY4LXBlcnNlbGluZ2t1aGFua3UtdGVyamFkaS1rZXRpa2EtaGFzcmF0LXNla3N1YWxrdS1tZW11bmNhay1taW5vcmktaGF0c3VuZQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sdmf-037.jpg" group-title="?? AYAH JAHAT", SDMF-037 Anak Yang Tidak Sanggup Meninggalkan Ayahnya Sendirian Karena Di PHK – Mirei Aoi
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zZG1mLTAzNy1hbmFrLXlhbmctdGlkYWstc2FuZ2d1cC1tZW5pbmdnYWxrYW4tYXlhaG55YS1zZW5kaXJpYW4ta2FyZW5hLWRpLXBoay1taXJlaS1hb2k.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dandy-596.jpg" group-title="?? KELUARGA", DANDY-596 Hubungan Antara Perawat Dan Adik Tirinya – Sakura Nene
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kYW5keS01OTYtaHVidW5nYW4tYW50YXJhLXBlcmF3YXQtZGFuLWFkaWstdGlyaW55YS1zYWt1cmEtbmVuZQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/start-370.jpg" group-title="?? LAKI HEBAT", START-370 Digoda Agent Property – Yuna Ogura
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zdGFydC0zNzAtZGlnb2RhLWFnZW50LXByb3BlcnR5LXl1bmEtb2d1cmE.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-241.jpg" group-title="?? BELAJAR SEKOLAH", SSIS-241 Cinta Terlarang Guru SMA – Yua Mikami
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc2lzLTI0MS1jaW50YS10ZXJsYXJhbmctZ3VydS1zbWEteXVhLW1pa2FtaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mida-483.jpg" group-title="?? LAKI HEBAT", MIDA-483 Suster Ngentot Anti Ngesot Bagian 82 – Rio Miyaji
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWRhLTQ4My1zdXN0ZXItbmdlbnRvdC1hbnRpLW5nZXNvdC1iYWdpYW4tODItcmlvLW1peWFqaQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/kawd-922.jpg" group-title="?? LAKI HEBAT", KAWD-922 Orgasme Berkali Kali – Mayuki Ito
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9rYXdkLTkyMi1vcmdhc21lLWJlcmthbGkta2FsaS1tYXl1a2ktaXRv.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-463.jpg" group-title="?? LAKI HEBAT", SONE-463 Demi Viral Aku Rela Di Obral – Hime Hayasaka
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTQ2My1kZW1pLXZpcmFsLWFrdS1yZWxhLWRpLW9icmFsLWhpbWUtaGF5YXNha2E.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/hunta-322.jpg" group-title="?? IBU JAHAT", HUNTA-322 Ibu Mabuk Anak Jadi Korban – Part 1
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9odW50YS0zMjItaWJ1LW1hYnVrLWFuYWstamFkaS1rb3JiYW4tcGFydC0x.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dldss-338.jpg" group-title="?? LAKI HEBAT", DLDSS-338 CLBK Cinta Lama Belum Kelar – Rio Hiiragi
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kbGRzcy0zMzgtY2xiay1jaW50YS1sYW1hLWJlbHVtLWtlbGFyLXJpby1oaWlyYWdp.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/roe-166.jpg" group-title="?? LAKI HEBAT", ROE-166 Tiga Hari Dientot Anak Sampai Hamil – Maki Tomoda
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9yb2UtMTY2LXRpZ2EtaGFyaS1kaWVudG90LWFuYWstc2FtcGFpLWhhbWlsLW1ha2ktdG9tb2Rh.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-367.jpg" group-title="?? LAKI HEBAT", SONE-367 FWB nya Pake Perasaan Sih… – Ai Hongou
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTM2Ny1md2ItbnlhLXBha2UtcGVyYXNhYW4tc2loLWFpLWhvbmdvdQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jufe-189.jpg" group-title="?? LAKI HEBAT", JUFE-189 Akulah Pengagum Kontolmu – Ayane Sezaki
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWZlLTE4OS1ha3VsYWgtcGVuZ2FndW0ta29udG9sbXUtYXlhbmUtc2V6YWtp.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mide-284.jpg" group-title="?? LAKI HEBAT", MIDE-284 Akibat Hutang Judi – Anri Okita
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWRlLTI4NC1ha2liYXQtaHV0YW5nLWp1ZGktYW5yaS1va2l0YQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nima-045.jpg" group-title="?? LAKI HEBAT", NIMA-045 Si Tomboy yg Minta di Geboy – Waka Misono, Kana Yura
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uaW1hLTA0NS1zaS10b21ib3kteWctbWludGEtZGktZ2Vib3ktd2FrYS1taXNvbm8ta2FuYS15dXJh.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/atid-454.jpg" group-title="?? LAKI HEBAT", ATID-454 Pasrah Kepada Putraku – Hijiri Maihara
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hdGlkLTQ1NC1wYXNyYWgta2VwYWRhLXB1dHJha3UtaGlqaXJpLW1haWhhcmE.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/gvh-746.jpg" group-title="?? LAKI HEBAT", GVH-746 Terima Kasih Atas Pelajaran Berharganya Kak – Yui Sayama
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9ndmgtNzQ2LXRlcmltYS1rYXNpaC1hdGFzLXBlbGFqYXJhbi1iZXJoYXJnYW55YS1rYWsteXVpLXNheWFtYQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juq-995.jpg" group-title="?? LAKI HEBAT", JUQ-995 Perkasa Yang Lemah – Miki Akai
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdXEtOTk1LXBlcmthc2EteWFuZy1sZW1haC1taWtpLWFrYWk.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pppe-323.jpg" group-title="?? LAKI HEBAT", PPPE-323 Pekerja Rumah Tangga Kesepian – Hana Himesaki
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcHBlLTMyMy1wZWtlcmphLXJ1bWFoLXRhbmdnYS1rZXNlcGlhbi1oYW5hLWhpbWVzYWtp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-002.jpg" group-title="?? LAKI HEBAT", JUL-002 Mengajari Keponakan yang masih Perjaka – Maki Hojo
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMDAyLW1lbmdhamFyaS1rZXBvbmFrYW4teWFuZy1tYXNpaC1wZXJqYWthLW1ha2ktaG9qbw.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-923.jpg" group-title="?? LAKI HEBAT", SONE-923 COCOMELONXXX – Mitsuha Ashitaba
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTkyMy1jb2NvbWVsb254eHgtbWl0c3VoYS1hc2hpdGFiYQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-053.jpg" group-title="?? LAKI HEBAT", SSIS-053 Pelayan Cafe Bohay Hyper Sex – Miharu Usa
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc2lzLTA1My1wZWxheWFuLWNhZmUtYm9oYXktaHlwZXItc2V4LW1paGFydS11c2E.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sspd-175.jpg" group-title="📺||LAKI HEBAT||📺", SSPD-175 Dendam yang Membara – Tina Nanami, Miwa Suzaki
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc3BkLTE3NS1kZW5kYW0teWFuZy1tZW1iYXJhLXRpbmEtbmFuYW1pLW1pd2Etc3V6YWtp.m3u8
+
+
+
+=========================>
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/cawd-677.jpg" group-title="📺||BELAJAR SEKOLAH||📺", CAWD-677 Hadiah Dari Guruku Tercinta Bikin Puas, Ketagihan Dan Tak Terlupakan – Yuuhi Shitara
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9jYXdkLTY3Ny1oYWRpYWgtZGFyaS1ndXJ1a3UtdGVyY2ludGEtYmlraW4tcHVhcy1rZXRhZ2loYW4tZGFuLXRhay10ZXJsdXBha2FuLXl1dWhpLXNoaXRhcmE.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssni-152.jpg" group-title="📺||BELAJAR SEKOLAH||📺", SSNI-152 Guru Cantik Diganbang Sekelas – Yua Mikami
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc25pLTE1Mi1ndXJ1LWNhbnRpay1kaWdhbmJhbmctc2VrZWxhcy15dWEtbWlrYW1p.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fsdss-907.jpg" group-title="📺||BELAJAR SEKOLAH||📺", FSDSS-907 Murid Binal Nakalnya Ga Ada Lawan – Sora Eren
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mc2Rzcy05MDctbXVyaWQtYmluYWwtbmFrYWxueWEtZ2EtYWRhLWxhd2FuLXNvcmEtZXJlbg.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dldss-430.jpg" group-title="📺||BELAJAR SEKOLAH||📺", DLDSS-430 Pelakor Berkedok Guru TK – Mami Zenba
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kbGRzcy00MzAtcGVsYWtvci1iZXJrZWRvay1ndXJ1LXRrLW1hbWktemVuYmE.m3u8
+
+=========================>
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nsps-487.jpg" group-title="📺||SI CANTIK||📺", NSPS-487 Merubah Istriku Menjadi Budak Seks – Iroha Narumiya
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uc3BzLTQ4Ny1tZXJ1YmFoLWlzdHJpa3UtbWVuamFkaS1idWRhay1zZWtzLWlyb2hhLW5hcnVtaXlh.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jur-287.jpg" group-title="📺||SI CANTIK||📺", JUR-287 Istri Cantik Kebanggaan Suami – Mary Tachibana
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdXItMjg3LWlzdHJpLWNhbnRpay1rZWJhbmdnYWFuLXN1YW1pLW1hcnktdGFjaGliYW5h.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssni-732.jpg" group-title="📺||SI CANTIK||📺", SSNI-732 Menuruti Perintah Suami – Aika Yumeno
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc25pLTczMi1tZW51cnV0aS1wZXJpbnRhaC1zdWFtaS1haWthLXl1bWVubw.m3u8
+
+
+=========================>
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-373.jpg" group-title="?? KANTOR & KERJAAN", ADN-373 Tak Direlakan Bossku – Kana Kusakabe
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMzczLXRhay1kaXJlbGFrYW4tYm9zc2t1LWthbmEta3VzYWthYmU.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/voss-171.jpg" group-title="?? KANTOR & KERJAAN", VOSS-171 Bosku Seorang Wanita Panggilan – Maho Kanno
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92b3NzLTE3MS1ib3NrdS1zZW9yYW5nLXdhbml0YS1wYW5nZ2lsYW4tbWFoby1rYW5ubw.m3u8
+
+=========================>
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-469.jpg" group-title="?? MERTUA", JUL-469 Semalam Bersama Mertua – Yuko Shiraki
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtNDY5LXNlbWFsYW0tYmVyc2FtYS1tZXJ0dWEteXVrby1zaGlyYWtp.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-078.jpg" group-title="?? MERTUA", JUL-078 Di Gelapnya Malam Bersama Menantu Toge – Saori Yagami
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWwtMDc4LWRpLWdlbGFwbnlhLW1hbGFtLWJlcnNhbWEtbWVuYW50dS10b2dlLXNhb3JpLXlhZ2FtaQ.m3u8
+
+
+=========================>
+
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-018.jpg" group-title="?? KELUARGA", ADN-018 Diperkosa Adik Ipar – Ai Sayama
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMDE4LWRpcGVya29zYS1hZGlrLWlwYXItYWktc2F5YW1h.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-245.jpg" group-title="?? KELUARGA", MEYD-245 Perselingkuhan Dengan Kakak Ipar – Meguri
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTI0NS1wZXJzZWxpbmdrdWhhbi1kZW5nYW4ta2FrYWstaXBhci1tZWd1cmk.m3u8
+
+
+=========================>
+
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pred-111.jpg" group-title="?? IBU JAHAT", PRED-111 Dikibulin Ibu-Ibu RT – Aika Yamagishi
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcmVkLTExMS1kaWtpYnVsaW4taWJ1LWlidS1ydC1haWthLXlhbWFnaXNoaQ.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nsps-873.jpg" group-title="?? IBU JAHAT", NSPS-873 Cinta Terlarang Ibu Dan Anak Tiri – Reiko Kitagawa
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uc3BzLTg3My1jaW50YS10ZXJsYXJhbmctaWJ1LWRhbi1hbmFrLXRpcmktcmVpa28ta2l0YWdhd2E.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-032.jpg" group-title="?? IBU JAHAT", ADN-032 Obsesi Murid Terhadap Ibu Guru Cantik – Yui Hatano
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tMDMyLW9ic2VzaS1tdXJpZC10ZXJoYWRhcC1pYnUtZ3VydS1jYW50aWsteXVpLWhhdGFubw.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dvdes-880.jpg" group-title="?? IBU JAHAT", DVDES-880 Teman Sekelasku Mengerjai Ibuku Sendiri – Chitose Saegusa
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kdmRlcy04ODAtdGVtYW4tc2VrZWxhc2t1LW1lbmdlcmphaS1pYnVrdS1zZW5kaXJpLWNoaXRvc2Utc2FlZ3VzYQ.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ksbj-196.jpg" group-title="?? IBU JAHAT", KSBJ-196 Dibantu Ibuku – Mako Oda
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9rc2JqLTE5Ni1kaWJhbnR1LWlidWt1LW1ha28tb2Rh.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/urkk-101.jpg" group-title="?? IBU JAHAT", URKK-101 Demi Ibu, Apapun Akan Ku Lakukan – Sunao Kokonoi
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS91cmtrLTEwMS1kZW1pLWlidS1hcGFwdW4tYWthbi1rdS1sYWt1a2FuLXN1bmFvLWtva29ub2k.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/roe-461.jpg" group-title="?? IBU JAHAT", ROE-461 Inget, Ini Cuma Hiburan, Bukan Untuk Di Tiru!! – Sakura Satsuki
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9yb2UtNDYxLWluZ2V0LWluaS1jdW1hLWhpYnVyYW4tYnVrYW4tdW50dWstZGktdGlydS1zYWt1cmEtc2F0c3VraQ.m3u8
+
+=========================>
+
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/fsdss-989.jpg" group-title="?? AYAH JAHAT", FSDSS-989 Semoga, Aku Bukan Ayahnya – Nene Yoshitaka
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9mc2Rzcy05ODktc2Vtb2dhLWFrdS1idWthbi1heWFobnlhLW5lbmUteW9zaGl0YWth.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/meyd-572.jpg" group-title="?? AYAH JAHAT", MEYD-572 10 Kali Melakukannya Dengan Ayah Mertua, Disaat Suami Sedang Merokok – Kaho Imai
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9tZXlkLTU3Mi0xMC1rYWxpLW1lbGFrdWthbm55YS1kZW5nYW4tYXlhaC1tZXJ0dWEtZGlzYWF0LXN1YW1pLXNlZGFuZy1tZXJva29rLWthaG8taW1haQ.m3u8
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sdmf-037.jpg" group-title="?? AYAH JAHAT", SDMF-037 Anak Yang Tidak Sanggup Meninggalkan Ayahnya Sendirian Karena Di PHK – Mirei Aoi
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zZG1mLTAzNy1hbmFrLXlhbmctdGlkYWstc2FuZ2d1cC1tZW5pbmdnYWxrYW4tYXlhaG55YS1zZW5kaXJpYW4ta2FyZW5hLWRpLXBoay1taXJlaS1hb2k.m3u8
+
+=========================>
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/snos-070.jpg" group-title="?? MERTUA", SNOS-070 Obat Mujarab Untuk Menantu Biadab! – Hana Kuraki
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zbm9zLTA3MC1vYmF0LW11amFyYWItdW50dWstbWVuYW50dS1iaWFkYWItaGFuYS1rdXJha2k.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ure-068.jpg" group-title="?? SI CANTIK", URE-068 Perselingkuhanku Terjadi Ketika Hasrat Seksualku Memuncak – Minori Hatsune
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS91cmUtMDY4LXBlcnNlbGluZ2t1aGFua3UtdGVyamFkaS1rZXRpa2EtaGFzcmF0LXNla3N1YWxrdS1tZW11bmNhay1taW5vcmktaGF0c3VuZQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dandy-596.jpg" group-title="?? KELUARGA", DANDY-596 Hubungan Antara Perawat Dan Adik Tirinya – Sakura Nene
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kYW5keS01OTYtaHVidW5nYW4tYW50YXJhLXBlcmF3YXQtZGFuLWFkaWstdGlyaW55YS1zYWt1cmEtbmVuZQ.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/hunta-322.jpg" group-title="?? IBU JAHAT", HUNTA-322 Ibu Mabuk Anak Jadi Korban – Part 1
+https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9odW50YS0zMjItaWJ1LW1hYnVrLWFuYWstamFkaS1rb3JiYW4tcGFydC0x.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/adn-438.jpg" group-title="?? BELAJAR SEKOLAH", ADN-438 Hatiku Hancur, Semua Karena Bu Guru! – Nanami Misaki
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hZG4tNDM4LWhhdGlrdS1oYW5jdXItc2VtdWEta2FyZW5hLWJ1LWd1cnUtbmFuYW1pLW1pc2FraQ.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/wanz-888.jpg" group-title="?? LAKI HEBAT", WANZ-888 Nafsu Gadis Nakal Mantap – Matsuri Kiritani
@@ -167,10 +309,7 @@ https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2Lm
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zdGFydC0xMTItbXVkaWstdGFodW4tYmFydS1kYXBldC1oYWRpYWgtZGFyaS1jZXdlay1iaW5hbC1tb21vbmEta29pYnVjaGk.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dass-250.jpg" group-title="?? SI CANTIK", DASS-250 Antara Aku, Istriku Dan Bapakku – Mary Tachibana
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kYXNzLTI1MC1hbnRhcmEtYWt1LWlzdHJpa3UtZGFuLWJhcGFra3UtbWFyeS10YWNoaWJhbmE.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/ssis-053.jpg" group-title="?? LAKI HEBAT", SSIS-053 Pelayan Cafe Bohay Hyper Sex – Miharu Usa
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc2lzLTA1My1wZWxheWFuLWNhZmUtYm9oYXktaHlwZXItc2V4LW1paGFydS11c2E.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sspd-175.jpg" group-title="?? LAKI HEBAT", SSPD-175 Dendam yang Membara – Tina Nanami, Miwa Suzaki
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zc3BkLTE3NS1kZW5kYW0teWFuZy1tZW1iYXJhLXRpbmEtbmFuYW1pLW1pd2Etc3V6YWtp.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sdmf-031.jpg" group-title="?? KELUARGA", SDMF-031 Membenamkan Wajahku Di Memek Adikku Membuatku Merasa Lebih Tenang – Mai Hanakari
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zZG1mLTAzMS1tZW1iZW5hbWthbi13YWphaGt1LWRpLW1lbWVrLWFkaWtrdS1tZW1idWF0a3UtbWVyYXNhLWxlYmloLXRlbmFuZy1tYWktaGFuYWthcmk.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/atid-510.jpg" group-title="?? LAKI HEBAT", ATID-510 Pustakawan Binal – Rino Yuki
@@ -239,10 +378,7 @@ https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2Lm
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdXktMDE1LXRlbWFuLWlidS1zZW9yYW5nLW1hbmlhay1zZXgtYWtpLXNhc2FraQ.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/venu-448.jpg" group-title="?? IBU JAHAT", VENU-448 Threesome Ibu dan 2 Anak Tiri – Ai Uehara
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92ZW51LTQ0OC10aHJlZXNvbWUtaWJ1LWRhbi0yLWFuYWstdGlyaS1haS11ZWhhcmE.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mimk-140.jpg" group-title="?? LAKI HEBAT", MIMK-140 Akhirnya Aku Tahu yg Aku Butuhkan, Terima Kasih Pak – Non Shirohana
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taW1rLTE0MC1ha2hpcm55YS1ha3UtdGFodS15Zy1ha3UtYnV0dWhrYW4tdGVyaW1hLWthc2loLXBhay1ub24tc2hpcm9oYW5h.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/venx-108.jpg" group-title="?? LAKI HEBAT", VENX-108 Tidak Bisa Hidup Tanpa Putranya – Kana Morizawa
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS92ZW54LTEwOC10aWRhay1iaXNhLWhpZHVwLXRhbnBhLXB1dHJhbnlhLWthbmEtbW9yaXphd2E.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pred-829.jpg" group-title="?? IBU JAHAT", PRED-829 Menggoda Ibu Guru Cantik – Karen Yuzuriha
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcmVkLTgyOS1tZW5nZ29kYS1pYnUtZ3VydS1jYW50aWsta2FyZW4teXV6dXJpaGE.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pred-783.jpg" group-title="?? LAKI HEBAT", PRED-783 Agency Plus-Plus – Natsuki Waka
@@ -383,22 +519,7 @@ https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2Lm
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9oYmFkLTI1Ni1zZW9yYW5nLWlzdHJpLW11ZGEtZGlwZXJrb3NhLW9sZWgta2Vsb21wb2stYWJnLXByZW1hbi1kaS1kZXBhbi1zdWFtaW55YS1zYXlhLW5peWFtYQ.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jur-004.jpg" group-title="?? IBU JAHAT", JUR-004 Ibu Mertua Yang Kesepian – Yuna Shiina
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdXItMDA0LWlidS1tZXJ0dWEteWFuZy1rZXNlcGlhbi15dW5hLXNoaWluYQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/dldss-338.jpg" group-title="?? LAKI HEBAT", DLDSS-338 CLBK Cinta Lama Belum Kelar – Rio Hiiragi
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9kbGRzcy0zMzgtY2xiay1jaW50YS1sYW1hLWJlbHVtLWtlbGFyLXJpby1oaWlyYWdp.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/roe-166.jpg" group-title="?? LAKI HEBAT", ROE-166 Tiga Hari Dientot Anak Sampai Hamil – Maki Tomoda
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9yb2UtMTY2LXRpZ2EtaGFyaS1kaWVudG90LWFuYWstc2FtcGFpLWhhbWlsLW1ha2ktdG9tb2Rh.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/sone-367.jpg" group-title="?? LAKI HEBAT", SONE-367 FWB nya Pake Perasaan Sih… – Ai Hongou
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9zb25lLTM2Ny1md2ItbnlhLXBha2UtcGVyYXNhYW4tc2loLWFpLWhvbmdvdQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jufe-189.jpg" group-title="?? LAKI HEBAT", JUFE-189 Akulah Pengagum Kontolmu – Ayane Sezaki
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWZlLTE4OS1ha3VsYWgtcGVuZ2FndW0ta29udG9sbXUtYXlhbmUtc2V6YWtp.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/mide-284.jpg" group-title="?? LAKI HEBAT", MIDE-284 Akibat Hutang Judi – Anri Okita
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9taWRlLTI4NC1ha2liYXQtaHV0YW5nLWp1ZGktYW5yaS1va2l0YQ.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/nima-045.jpg" group-title="?? LAKI HEBAT", NIMA-045 Si Tomboy yg Minta di Geboy – Waka Misono, Kana Yura
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9uaW1hLTA0NS1zaS10b21ib3kteWctbWludGEtZGktZ2Vib3ktd2FrYS1taXNvbm8ta2FuYS15dXJh.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/atid-454.jpg" group-title="?? LAKI HEBAT", ATID-454 Pasrah Kepada Putraku – Hijiri Maihara
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9hdGlkLTQ1NC1wYXNyYWgta2VwYWRhLXB1dHJha3UtaGlqaXJpLW1haWhhcmE.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/gvh-746.jpg" group-title="?? LAKI HEBAT", GVH-746 Terima Kasih Atas Pelajaran Berharganya Kak – Yui Sayama
-https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9ndmgtNzQ2LXRlcmltYS1rYXNpaC1hdGFzLXBlbGFqYXJhbi1iZXJoYXJnYW55YS1rYWsteXVpLXNheWFtYQ.m3u8
+
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/pppe-317.jpg" group-title="?? AYAH JAHAT", PPPE-317 Ayah Cuma Mau Lebih Akrab Denganmu!! – Rima Arai
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9wcHBlLTMxNy1heWFoLWN1bWEtbWF1LWxlYmloLWFrcmFiLWRlbmdhbm11LXJpbWEtYXJhaQ.m3u8
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/jul-812.jpg" group-title="?? LAKI HEBAT", JUL-812 Pria Yang Paling Kubenci – Asahi Mizuno
