@@ -16,8 +16,7 @@ https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2Lm
 
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", JUC-696 Digenjot Ayah Mertua – Momoka Nishina
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWMtNjk2LWRpZ2Vuam90LWF5YWgtbWVydHVhLW1vbW9rYS1uaXNoaW5h.m3u8
-#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", SNOS-394 [Subtitle Indonesia] In A Rural Hot Spring Inn
-https://app.govideolink.com/videos/yE2g2y4fwbw8e6Dq7YHw/?utm_source=direct&utm_medium=invite_link
+
 
 =========================>
 
