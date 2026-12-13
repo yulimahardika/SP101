@@ -17,6 +17,8 @@ https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2Lm
 #EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", JUC-696 Digenjot Ayah Mertua – Momoka Nishina
 https://istrikucantik.hennirusmayana.workers.dev/play/aHR0cHM6Ly9rb2xla3NpamF2LmNvbS9qdWMtNjk2LWRpZ2Vuam90LWF5YWgtbWVydHVhLW1vbW9rYS1uaXNoaW5h.m3u8
 
+#EXTINF:-1 tvg-logo="https://thumbnail.vidstream.pw/image/juc-696.jpg" group-title="📺 ||AYAH JAHAT|| 📺", JUC-696 Digenjot Ayah Mertua – Momoka Nishina
+https://console.pixmax.ai/project-share/GpWMYp5iCe1BnJElSyPEJgnSX6dqtbGm?projectUuid=9cbc51bf-ac43-4439-b9a5-37110fa1ac95&fileUuid=1f1f692a-ce00-68f0-8352-15a3c391ee62
 
 =========================>
 
